@@ -1,0 +1,11 @@
+
+.idea/
+.vs/
+.vscode/
+
+snake
+*.exe
+*.out
+
+BestScores.txt
+BestScores
